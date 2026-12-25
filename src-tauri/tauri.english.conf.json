@@ -1,0 +1,16 @@
+{
+  "productName": "Live Subtitles English",
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Live Subtitles (English)",
+        "width": 460,
+        "height": 800,
+        "minWidth": 400,
+        "minHeight": 520,
+        "resizable": true
+      }
+    ]
+  }
+}

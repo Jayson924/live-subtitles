@@ -1,0 +1,48 @@
+:root {
+  --surface: #242424;
+  --surface-raised: #2e2e2e;
+  --line: #3d3d3d;
+  --ink: #ededed;
+  --muted: #a3a3a3;
+  --accent: #ffc83c;
+  --accent-ink: #1c1c1c;
+  --red: #ff6b5e;
+  --green: #5fd38d;
+  color-scheme: dark;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+html.overlay-mode,
+html.overlay-mode body,
+html.overlay-mode #app {
+  background: transparent;
+  overflow: hidden;
+}
+
+/* Matching phrases share one of these in the overlay and the transcript. */
+.group-1 { color: #a9d1ff; }
+.group-2 { color: #ffb0b0; }
+.group-3 { color: #b6e8b0; }
+.group-4 { color: #ffe08a; }
+.group-5 { color: #d7bcff; }
+.group-6 { color: #ffc9a0; }
+
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
